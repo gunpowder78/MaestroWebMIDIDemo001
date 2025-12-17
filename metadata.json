@@ -1,0 +1,5 @@
+{
+  "name": "Flywheel Music Player",
+  "description": "A high-fidelity music player UI with physics-based interactive controls.",
+  "requestFramePermissions": []
+}
